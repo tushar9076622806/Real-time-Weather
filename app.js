@@ -1,6 +1,6 @@
 
 let url = "https://api.openweathermap.org/data/2.5/weather?q="
-let api = "187bbe60fd359143708cad864f86e6f3";
+let api = "api key";
 let box1 = document.querySelector(".box1");
 let box2 = document.querySelector(".box2");
 let box3 = document.querySelector(".box3");
