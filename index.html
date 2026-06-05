@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+   <h1>Weather App</h1>
+
+
+   <div class="mainbox box1">
+    <img  src="/assets/easeweather.com.og-367052388.png" alt="">
+    <h1 class="weather">Weather</h1>
+    <h2 class="forecaste">Forecaste</h2>
+    <button type="button" class="start">Get Start</button>
+   </div>
+
+
+
+   <div class="mainbox box2 isActive">
+    <div class="search">
+      <input type="text" name="search" id="search" placeholder="Search City">
+      <div class="searchicon">      <i class="fa-solid fa-magnifying-glass"></i>  </div>
+    </div>
+    <div class="description">
+      <img src="/assets/rain.webp" alt="">
+       <p id="desc">Description</p>
+    </div>
+    <div class="temp">
+      <h1 id="temp">0<sup>o</sup> c</h1>
+      <p id="cityName">New York</p>
+    </div>
+    <div class="extraDetails">
+      <div class="wind">
+        <img src="/assets/wind.webp" alt="">
+        <div class="windData">
+          <p id="windSpeed">0km</p>
+          <p>wind</p>
+        </div>
+      </div>
+      <div class="humidity">
+        <img src="/assets/humidity_icon_216429.webp" alt="">
+        <div class="humidityData">
+          <p id="humidity">50%</p>
+          <p>Humidity</p>
+        </div>
+      </div>
+    </div>
+   </div>
+
+
+   <div class="mainbox box3 isActive">
+    <h1 class="err">404</h1>
+    <p class="msg"> Oops! Page Not Found</p>
+    <p class="msg1">The page you are looking for does not exists or has been removed.</p>
+    <button class="btn">Go Home</button>
+   </div>
+  
+
+
+
+
+    <script src="app.js"></script>  
+</body>
+</html>
